@@ -1,0 +1,17 @@
+[project]
+name = "langchain-streamlit-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "TOmelchenko", email = "39655695+TOmelchenko@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+langchain-streamlit-app = "langchain_streamlit_app:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
