@@ -7,7 +7,12 @@ authors = [
     { name = "TOmelchenko", email = "39655695+TOmelchenko@users.noreply.github.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "langchain==1.5.2",
+    "langchain-openrouter==0.3.0",
+    "python-dotenv==1.2.4",
+    "streamlit==1.67.0",
+]
 
 [project.scripts]
 langchain-streamlit-app = "langchain_streamlit_app:main"
